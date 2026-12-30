@@ -7,26 +7,25 @@ codice_1_livello,label_ITA_1_livello,label_ENG_1_livello,label_DEU_1_livello,cod
 01,Non telematico,Non-electronic,Nicht Telematisch,01.2,Non telematico con intermediario,Direct non-electronic with mediator,Nicht telematisch mit Vermittler,01.2.3,GDO - Grande Distribuzione Organizzata,Large scale distribution,Organisierter Großvertrieb
 01,Non telematico,Non-electronic,Nicht Telematisch,01.2,Non telematico con intermediario,Direct non-electronic with mediator,Nicht telematisch mit Vermittler,01.2.4,CAF/Patronato,Assistance Centre,Assistenzzentrum
 01,Non telematico,Non-electronic,Nicht Telematisch,01.2,Non telematico con intermediario,Direct non-electronic with mediator,Nicht telematisch mit Vermittler,01.2.5,Altro intermediario,Other mediator,Sonstiger Vermittler
-02,Applicativo,Application,Applikation,02.1,Applicazione con compilazione modulo libero,Application with free form,Online-Formular nicht ausgefüllt,,,,
-02,Applicativo,Application,Applikation,02.2,Applicazione con modulo precompilato,Application with pre-filled form,Vorkompiliertes Online-Modul,,,,
-02,Applicativo,Application,Applikation,,,,,,,,
-02,Applicativo,Application,Applikation,,,,,,,,
-02,Applicativo,Application,Applikation,,,,,,,,
+02,Applicativo,Application,Softwareapplikation,02.1,Applicazione con compilazione modulo libero,Software application with free form,Softwareapplikation mit formular nicht ausgefüllt,,,,
+02,Applicativo,Application,Softwareapplikation,02.2,Applicazione con modulo precompilato,Software application with pre-filled form,Softwareapplikation mit vorkompiliertes Modul,,,,
+02,Applicativo,Application,Softwareapplikation,02.3,Applicazione Web,Web Application,Web-Applikation,,,,
+02,Applicativo,Application,Softwareapplikation,02.4,Applicazione Desktop,Desktop Application,Desktop-Applikation,,,,
+02,Applicativo,Application,Softwareapplikation,02.5,App mobile,Mobile app,Mobile Anwendung,,,,
 03,Telefono,Telephone,Telefon,03.1,Numero dedicato/voce,Voice,Dedizierte Nummer/Stimme,,,,
 03,Telefono,Telephone,Telefon,03.2,Call center,Call Center,Call Center,,,,
 03,Telefono,Telephone,Telefon,03.3,Fax,Fax,Fax,,,,
 04,Email,Email,E-Mail,04.1,Posta Elettronica Certificata - PEC,Certified Electronic Mail,Zertifizierte elektronische Post - PEC,,,,
 04,Email,Email,E-Mail,04.2,Email tradizionale,E-mail,E-Mail,,,,
-05,Altro telematico,Other electronic,Sonstige Telematik,05.1,App mobile,Mobile app,Mobile Anwendung,,,,
-05,Altro telematico,Other electronic,Sonstige Telematik,05.2,TV on demand,TV on demand,TV auf Abruf,,,,
-05,Altro telematico,Other electronic,Sonstige Telematik,05.3,Totem,Computer kiosk,Totem,,,,
-05,Altro telematico,Other electronic,Sonstige Telematik,05.4,Video conferenza,Video conferencing,Videokonferenz,,,,
-05,Altro telematico,Other electronic,Sonstige Telematik,05.5,Piattaforma PagoPA,PagoPA Platform,PagoPA-Plattform,05.5.1,Pagamento in tempo reale,Real time payment,Echtzeit-Zahlung
-05,Altro telematico,Other electronic,Sonstige Telematik,05.5,Piattaforma PagoPA,PagoPA Platform,PagoPA-Plattform,05.5.2,Incasso preautorizzato,Pre-authorised payment,Vorautorisierte Zahlung
-05,Altro telematico,Other electronic,Sonstige Telematik,05.5,Piattaforma PagoPA,PagoPA Platform,PagoPA-Plattform,05.5.3,Pagamento attivo presso PSP - Prestatore di Servizio di Pagamento,Payment carried out through Service Payment Provider,Zahlung erfolgt über Service Payment Provider
-05,Altro telematico,Other electronic,Sonstige Telematik,05.6,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.6.1,Ordine permanente,Standing order,Dauerauftrag
-05,Altro telematico,Other electronic,Sonstige Telematik,05.6,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.6.2,Addebito diretto - SEPA,Direct debit,Direktabbuchung
-05,Altro telematico,Other electronic,Sonstige Telematik,05.6,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.6.3,Bonifico,Bank transfer,Banküberweisung
-05,Altro telematico,Other electronic,Sonstige Telematik,05.6,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.6.4,MAV/RAV,Payment against notice,Zahlung gegen Mahnung
-05,Altro telematico,Other electronic,Sonstige Telematik,05.6,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.6.5,F24,Paymnet form F24,F24
-05,Altro telematico,Other electronic,Sonstige Telematik,05.6,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.6.6,F23,Payment form F23,F23
+05,Altro telematico,Other electronic,Sonstige Telematik,05.1,TV on demand,TV on demand,TV auf Abruf,,,,
+05,Altro telematico,Other electronic,Sonstige Telematik,05.2,Totem,Computer kiosk,Totem,,,,
+05,Altro telematico,Other electronic,Sonstige Telematik,05.3,Video conferenza,Video conferencing,Videokonferenz,,,,
+05,Altro telematico,Other electronic,Sonstige Telematik,05.4,Piattaforma PagoPA,PagoPA Platform,PagoPA-Plattform,05.4.1,Pagamento in tempo reale,Real time payment,Echtzeit-Zahlung
+05,Altro telematico,Other electronic,Sonstige Telematik,05.4,Piattaforma PagoPA,PagoPA Platform,PagoPA-Plattform,05.4.2,Incasso preautorizzato,Pre-authorised payment,Vorautorisierte Zahlung
+05,Altro telematico,Other electronic,Sonstige Telematik,05.4,Piattaforma PagoPA,PagoPA Platform,PagoPA-Plattform,05.4.3,Pagamento attivo presso PSP - Prestatore di Servizio di Pagamento,Payment carried out through Service Payment Provider,Zahlung erfolgt über Service Payment Provider
+05,Altro telematico,Other electronic,Sonstige Telematik,05.5,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.5.1,Ordine permanente,Standing order,Dauerauftrag
+05,Altro telematico,Other electronic,Sonstige Telematik,05.5,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.5.2,Addebito diretto - SEPA,Direct debit,Direktabbuchung
+05,Altro telematico,Other electronic,Sonstige Telematik,05.5,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.5.3,Bonifico,Bank transfer,Banküberweisung
+05,Altro telematico,Other electronic,Sonstige Telematik,05.5,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.5.4,MAV/RAV,Payment against notice,Zahlung gegen Mahnung
+05,Altro telematico,Other electronic,Sonstige Telematik,05.5,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.5.5,F24,Paymnet form F24,F24
+05,Altro telematico,Other electronic,Sonstige Telematik,05.5,Pagamenti bancari automatici,Automated bank payment,Automatische Banküberweisungen,05.5.6,F23,Payment form F23,F23
